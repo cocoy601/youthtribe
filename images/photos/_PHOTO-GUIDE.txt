@@ -1,0 +1,66 @@
+HOW TO SWAP IN YOUR REAL PHOTOS
+===============================
+
+Every photo in this folder is a stock placeholder. To use your own photo:
+
+  1. Delete (or move away) the placeholder you want to replace.
+  2. Put your photo in this folder.
+  3. Rename it to EXACTLY the same name as the one you removed,
+     e.g.  "home-hero.jpg"  (lowercase, same spelling, ending in .jpg).
+  4. Refresh the website. Done.
+
+Tips
+  • Save photos as .jpg. Keep each photo under about 500 KB so pages load
+    fast on phones. Around 1600 px wide is plenty for most photos.
+  • The site shows photos in black & white to match the design.
+    To show them in colour, open css/style.css and change
+        --photo-filter: grayscale(100%) contrast(1.05);
+    to
+        --photo-filter: none;
+  • Only use photos the fellowship has permission to publish,
+    especially photos of minors.
+
+
+WHICH FILE GOES WHERE
+---------------------
+File name              Where it shows                                   Best shape
+---------------------  -----------------------------------------------  ----------------
+home-hero.jpg          Home page big background photo (group photo)     wide (16:9)
+event-featured-1.jpg   Home "Upcoming Activity" + Activities card 1     wide (16:9)
+                       (Christmas Party)
+event-featured-2.jpg   Activities card 2 (Christmas Caroling)           wide (16:9)
+about-group.jpg        About page top photo                             4:3
+leader-head-pastor.jpg About page: Pastor Jeamr Sanchez                 square, face centred
+leader-pastor.jpg      About page: Pastor Mary Jane Sanchez             square, face centred
+leader-president.jpg   About page: Raniel Ruiz (President)              square, face centred
+leader-youth-leader.jpg About page: Kent Sanchez (Youth Leader)         square, face centred
+church-building.jpg    Our Church page top photo                        4:3
+games-01.jpg           Youth Games slider, slide 1 (shown in colour)    any; fits inside
+games-02.jpg           Youth Games slider, slide 2                      any; fits inside
+games-03.jpg           Youth Games slider, slide 3                      any; fits inside
+rooted-01.jpg          Devotion page slider, slide 1 (shown in colour)  any; fits inside
+rooted-02.jpg          Devotion page slider, slide 2                    any; fits inside
+rooted-03.jpg          Devotion page slider, slide 3                    any; fits inside
+                       (to add a slide: copy a <figure> block in devotion.html, name it rooted-04.jpg)
+gallery-01.jpg         Gallery: large first photo                       wide
+gallery-02.jpg         Gallery + Home "Recent Photos" (1st)             4:3
+gallery-03.jpg         Gallery                                          4:3
+gallery-04.jpg         Gallery + Home "Recent Photos" (2nd)             4:3
+gallery-05.jpg         Gallery + Home "Recent Photos" (3rd)             4:3
+gallery-06.jpg         Gallery: "Featured Moment" photo                 wide
+
+Photos are cropped automatically to fit their box, so any shape works;
+the "best shape" column just gives the nicest result.
+
+To ADD more gallery photos (gallery-07.jpg and so on), see the note
+inside gallery.html: copy one photo block and change the file name.
+
+
+LOGOS (in images/logos/)
+------------------------
+youth-tribe-logo.png   Youth Tribe shield & spears, no text (header, footer, home page, browser tab)
+youth-tribe-logo-full.png  Original logo with "YOUTH TRIBES" text (not used, kept as a backup)
+church-logo.webp       Christian Living Church logo
+games-icon.png         Youth Games icon
+devotion-icon.webp     Devotion icon
+Replace these the same way: same file name, same ending.
